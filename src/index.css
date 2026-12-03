@@ -1,0 +1,74 @@
+@import "@ibm/plex-sans/css/ibm-plex-sans-default.min.css";
+@import "@ibm/plex-serif/css/ibm-plex-serif-default.min.css";
+
+/* Font Fibonacci sizing: (1.1), 1.3, 2.1, 3.4 */
+/* Vertical sizing based on 3.4 (character cell size): 0.85, 1.7, 3.4, 6.8 */
+
+* {
+  border: none;
+  box-sizing: border-box; 
+  margin: 0;
+ }
+
+:root[data-theme='light'] {
+  --hue: 280;
+  --secondary-hue: calc(var(--hue) + 22.5);
+
+  --very-dark: oklch(0 0 var(--hue));
+  --dark: oklch(0.175 0 var(--hue));
+  --mid: oklch(0.3 0.025 var(--hue));
+  --light: oklch(0.75 0.025 var(--hue));
+  --very-light: oklch(0.95 0.0 var(--hue));
+
+  --accent: oklch(0.175 0.02 var(--secondary-hue));
+}
+
+:root {
+  --z1: 1000;
+  --z2: 2000;
+
+  background: var(--dark);
+  color: var(--light);
+  font-family: "IBM Plex Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  filter: saturate(0.5);
+  margin: 0;
+  overflow: hidden;
+  padding: 0; 
+}
+
+#root {
+  display: flex;
+  position: relative;
+}
+
+a {
+  cursor: pointer;
+  text-decoration: none;
+}
+
+button {
+  background: none;
+  display: block;
+	border: none;
+	font: inherit;
+}
+
+h1, h2, h3, h4 {
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+}
+
+li {
+  list-style-type: none;
+}

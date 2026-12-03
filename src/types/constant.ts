@@ -1,0 +1,1 @@
+export const CELL_SIZE_REM = 3.4;

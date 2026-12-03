@@ -1,0 +1,29 @@
+.root {
+  align-items: center;
+  border: 0.5px solid var(--very-dark);
+  color: var(--light);
+  display: flex;
+  font-size: 2.1rem;
+  font-weight: 300;
+  height: 3.4rem;
+  justify-content: center;
+  position: relative;
+  width: 3.4rem;
+}
+
+.active {
+  background: var(--very-dark);
+  cursor: pointer;
+}
+
+.clickable {
+  cursor: pointer;
+}
+
+.clickable:hover {
+  background: var(--mid);
+}
+
+.disabled {
+  color: var(--very-dark);
+}

@@ -1,0 +1,18 @@
+/* Full screen container for react-window */
+.root {
+  /* filter: saturate(0); */
+  height: 100vh;
+  position: relative;
+  width: 100%;
+}
+
+.block {
+  display: flex;
+  justify-content: center;
+}
+
+.blockInner {
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: auto;
+}

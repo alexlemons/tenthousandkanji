@@ -1,0 +1,17 @@
+.root {
+  background: var(--light);
+  border: 0.1rem solid var(--very-light);
+  border-radius: 0.2rem;
+  color: var(--very-dark);
+  font-size: 0.8rem;
+  font-weight: 600;
+  left: 0.85rem;
+  position: fixed;
+  top: calc(7 * 3.4rem);
+  z-index: var(--z2);
+}
+
+.root:hover {
+  background: var(--very-light);
+  transform: rotate(30DEG);
+}

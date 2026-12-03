@@ -1,0 +1,141 @@
+.root {
+  background: var(--very-dark);
+  height: 100%;
+  overflow-y: scroll;
+  padding: 1.7rem;
+  position: fixed;
+  right: 0%;
+}
+
+
+.about {
+  align-items: center;
+  display: flex;
+  font-size: 2.1rem;
+  font-weight: 500;
+  height: 100%;
+  justify-content: center;
+}
+
+.about h1 {
+  letter-spacing: 0.1rem;
+}
+
+.error {
+  font-size: 1.1rem;
+  line-height: 1.7rem;
+}
+
+
+
+
+
+
+.root h2 {
+  align-items: center;
+  border: 0.5px solid var(--mid);
+  color: var(--very-light);
+  display: flex;
+  font-size: 3.4em;
+  height: 6.8rem;
+  justify-content: center;
+  line-height: 6.8rem;
+  margin-bottom: 1.7rem;
+  position: relative;
+  width: 6.8rem;
+}
+
+.root h2::before,
+.root h2::after {
+  content: "";
+  position: absolute;
+  background-color: var(--mid);
+  z-index: -1;
+}
+.root h2::before {
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 0.5px;
+  transform: translateX(-50%);
+}
+.root h2::after {
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 0.5px;
+  transform: translateY(-50%);
+}
+
+.paragraph{
+  margin-bottom: 3.4rem;
+}
+
+.paragraph p {
+  font-family: "IBM Plex Serif", serif;
+  margin-bottom: 0.85rem;
+}
+
+
+.term {
+  color: var(--very-light);
+}
+
+.text {
+  font-size: 1.1rem;
+  line-height: 1.7rem;
+  margin: 0;
+}
+
+.example {
+  align-items: center;
+  background: var(--accent);
+  border-radius: 0.5rem;
+  color: var(--very-light);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0.85rem;
+  text-align: center;
+}
+
+.example:not(:last-child) {
+  margin-bottom: 0.85rem;
+}
+
+.exampleRuby {
+  position: relative;
+}
+
+.exampleText {
+  font-size: 1.8rem;
+  letter-spacing: 0.3rem;
+}
+
+.exampleRuby rt {
+  font-size: 0.8rem;
+  opacity: 0.8;
+  /* position: absolute; */
+  /* top: -0.8rem; */
+  /* left: calc(50% - 0.3rem); */
+  /* transform: translate(calc(-50% + 0.15rem)); */
+  /* letter-spacing: 0; */
+}
+
+.exampleTranslation {
+  font-family: "IBM Plex Serif", sans-serif;
+  font-size: 1.1rem;
+  line-height: 1.7rem;
+  opacity: 0.7;
+}
+
+.related {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  justify-content: center;
+}
+
+.relatedCharacterCell {
+  border: 0.5px solid var(--mid);
+}
