@@ -1,3 +1,1 @@
-# kanjinoto
-
-漢字ノート
+# tenthousandkanji
