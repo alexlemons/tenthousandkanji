@@ -1,5 +1,5 @@
 {
-  "name": "kanjinoto",
+  "name": "tenthousandkanji",
   "private": true,
   "license": "UNLICENSED",
   "version": "1.0.0",
@@ -12,7 +12,6 @@
     "index": "node --experimental-strip-types --disable-warning=ExperimentalWarning tools/index-cli.ts"
   },
   "dependencies": {
-    "@ibm/plex-sans": "^1.1.0",
     "@ibm/plex-serif": "^2.0.0",
     "clsx": "^2.1.1",
     "react": "^19.2.7",
